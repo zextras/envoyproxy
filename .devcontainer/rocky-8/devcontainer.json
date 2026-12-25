@@ -1,6 +1,6 @@
 {
   "name": "yap-rocky-8",
-  "image": "m0rf30/yap-rocky-8:2.10.9",
+  "image": "m0rf30/yap-rocky-8:2.11.1",
   "customizations": {
     "vscode": {
       "settings": {
